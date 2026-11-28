@@ -25,7 +25,7 @@ i love my online fam!
 <div align="center">
 
 $\color{#ab5e5e}{\text{Semi-v when my social battery goes below 60, }}$
-$\color{#7283ac}{\text{iwc unless close friends.}}$
+$\color{#7283ac}{\text{iwc unless close friends at that time.}}$
 $\color{#ab5e5e}{\text{I don't have dni's as i block freely}}$
 $\color{#ab5e5e}{\text{Ask 2 friend in pt as i have my friend requests disabled.}}$
 $\color{#ab5e5e}{\text{I'm mostly afk or offtab in pt, so always w2i,}}$
