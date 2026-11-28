@@ -17,7 +17,8 @@ i love my online fam!
  [@piddlesjet](https://github.com/piddlesjet) ‿‿
  [@title-town](https://github.com/title-town) ‿‿
  [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) ‿‿
- [@pt-fashion](https://github.com/pt-fashion)
+ [@pt-fashion](https://github.com/pt-fashion) ‿‿
+ [@pt-hall-of-fans](https://github.com/pt-hall-of-fans)
 
 ⠀</details>
 </div>
