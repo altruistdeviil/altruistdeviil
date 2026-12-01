@@ -33,7 +33,7 @@ $\color{#ab5e5e}{\text{I'm mostly afk or offtab in pt, so always w2i,}}$
 $\color{#ab5e5e}{\text{c+h / interact freely unless i'm with fam/close friends.}}$
 
 
-[**a**ta](<https://altruistdeviil.atabook.org/>)⠀︵︵   [**g**uns](<https://guns.lol/altruistdeviil>)⠀︵︵   [p**rns.pa**ge](<https://en.pronouns.page/@altruistdeviil>)
+[**a**ta](<https://altruistdeviil.atabook.org/>)⠀︵︵   [**g**uns](<https://guns.lol/altruistdeviil>)⠀︵︵   [p**rns.pa**ge](<https://en.pronouns.page/@altruistdeviil>)⠀︵︵   [colormytree](https://colormytree.me/2026/01KBHT5EYPWES05GTREHBYNGEM)
 
 <img width="2048" height="228" alt="tumblr_59879d3e45c315c247ceebae03f2b328_bac26360_2048" src="https://github.com/user-attachments/assets/da8be58b-ba90-4162-9241-ea51151f4f37" />
 
